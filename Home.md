@@ -5,6 +5,7 @@ Owner of same motorcycles like: CAKE Kalk&, MAKKA, DMG (Alrendo light) and a BMW
 
 So lets start with some links:
 https://wiki.cakeriders.club/en/bikes/kalk
+![qrcode(1)](https://github.com/user-attachments/assets/e2ae2e63-62bd-4c47-ac18-613e89632feb)
 
 
 CAKE Kalk
